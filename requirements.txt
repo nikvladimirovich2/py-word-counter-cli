@@ -1,0 +1,4 @@
+# Runtime requirements for py-word-counter-cli.
+# The package itself has no third-party runtime dependencies. Installing it
+# from this file makes the `wordcounter` console script available.
+-e .

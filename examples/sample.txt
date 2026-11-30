@@ -1,0 +1,3 @@
+Hello, world! This is a sample file.
+It contains several lines, and several words.
+Words may repeat: hello world, hello again.

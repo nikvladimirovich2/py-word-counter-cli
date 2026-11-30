@@ -1,0 +1,2 @@
+# Development/test requirements for py-word-counter-cli.
+pytest>=8.0
